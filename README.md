@@ -1,4 +1,4 @@
-<p align="center"> gallery of stuff with @THE-ARCHPRIEST
+<p align="center"> gallery of stuff with <a href="https://github.com/THE-ARCHPRIEST" target="_blank">THE-ARCHPRIEST</a> :-)
 
 <p align="center"> <img width="437" alt="cat7" src="https://github.com/user-attachments/assets/319f146e-f85f-4f6c-ad23-f101ffc21bb9" />
 
