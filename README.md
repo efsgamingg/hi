@@ -20,6 +20,9 @@
 <img width="392" height="208" alt="9bfe9fcbde4e473f9869ba9b8a938804" src="https://github.com/user-attachments/assets/3134054f-d6dd-4ecc-a751-266c9a8e689b" />
 <img width="392" height="208" alt="d483ae1389ca4b218c3bd32b8ef4caed" src="https://github.com/user-attachments/assets/880317c3-7b46-4183-a064-14ca72672cb3" />
 <img width="300" height="300" alt="hellobro" src="https://github.com/user-attachments/assets/7e5209bf-8398-4da1-ab53-beafda7e8f91" />
-<img width="392" height="208" alt="vrchat" src="https://github.com/user-attachments/assets/6422dbfd-5cba-466f-9af9-550b4498230b" />
+<img width="280" height="208" alt="vrchat" src="https://github.com/user-attachments/assets/6422dbfd-5cba-466f-9af9-550b4498230b" />
+<img width="392" height="208" alt="Screenshot 2026-07-27 235059" src="https://github.com/user-attachments/assets/5478d574-b1ba-4c1e-bd51-26eb25646edf" />
+<img width="367" height="682" alt="Screenshot 2026-07-28 000747" src="https://github.com/user-attachments/assets/e364af40-acdb-46e9-9edc-1fc63b833077" />
+
 
 <p align="center"> thank you for spending time with me <img width="20" height="20" alt="speech3" src="https://github.com/user-attachments/assets/00b3e4a3-e43c-4489-9b2f-358ecf8b6e1f" />
